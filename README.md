@@ -15,16 +15,10 @@ a la interfaz de la computadora.
 Cámara OV7670 → captura en la Pico → procesamiento (formas/objetos)
 → resultado por [USB serial] → interfaz en PC → "OK" si detecta la pieza
 
-## Conexiones
-| OV7670 | Pico |
-|---|---|
-| SIOC / SIOD | GP[ ] / GP[ ] |
-| VSYNC / HREF / PCLK | GP[ ] / GP[ ] / GP[ ] |
-| XCLK | GP[ ] |
-| D0–D7 | GP[ ] – GP[ ] |
+
 
 ## Resultados
-- Resolución: [QQVGA/QVGA], velocidad: [X] fps
+- Resolución: [QQVGA/QVGA], velocidad:  fps
 - Formas detectadas: [círculo, cuadrado, triángulo...]
 - Precisión: [X de Y pruebas correctas]
 
@@ -34,4 +28,4 @@ Cámara OV7670 → captura en la Pico → procesamiento (formas/objetos)
 3. Colocar la pieza frente a la cámara.
 
 ## Autores
-Luis (Gallo) – ITSOEH, Ingeniería Mecatrónica
+Juan Luis,(ITESHU) Ingeniería Mecatrónica
